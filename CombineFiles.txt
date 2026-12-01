@@ -1,0 +1,9 @@
+
+input_files = ["MaliciousShortAnswers1.txt", "MaliciousShortAnswers2.txt"]
+output_file = "MaliciousShortAnswers.txt"
+
+with open(output_file, "w", encoding="utf-8") as outfile:
+    for filename in input_files:
+        with open(filename, "r", encoding="utf-8") as infile:
+            outfile.write(infile.read())
+            outfile.write("\n")  # Adds a newline between files
